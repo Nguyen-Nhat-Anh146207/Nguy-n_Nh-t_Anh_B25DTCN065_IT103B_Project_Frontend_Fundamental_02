@@ -1,0 +1,133 @@
+/* Reset cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background: #2c3e50;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  color: #ecf0f1;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+}
+
+.navbar ul li {
+  margin-left: 20px;
+}
+
+.navbar ul li a {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+main {
+  padding: 20px;
+}
+.id{
+    background-color: #373B3E;
+}
+h1 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+/* Buttons */
+.btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background: #3498db;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.category-table td:last-child {
+  text-align: center;   /* căn giữa nội dung trong cột */
+}
+
+.btn-edit, .btn-delete {
+  display: inline-block;
+  margin: 0 5px;        /* khoảng cách giữa các nút */
+}
+
+.btn btn-edit{
+    background-color: #FFC107;
+}
+.btn btn-delete{
+    background-color: #DC3545;
+}
+/* Table */
+.category-table {
+  width: 70%;              /* thu nhỏ bảng để dễ căn giữa */
+  margin: 20px auto;       /* căn giữa theo chiều ngang */
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.category-table th, .category-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.category-table th {
+  background: #f8f9fa;
+}
+
+
+/* Pagination */
+.pagination {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.pagination a {
+  display: inline-block;
+  margin: 0 5px;
+  padding: 6px 10px;
+  border: 1px solid #3498db;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #3498db;
+}
+
+.pagination a.active {
+  background: #3498db;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #212529;
+  margin-top: 20px;
+  font-size: 13px;
+}

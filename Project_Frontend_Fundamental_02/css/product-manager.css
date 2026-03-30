@@ -1,0 +1,144 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background: #2c3e50;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  color: #ecf0f1;
+  font-weight: bold;
+  font-size: 18px;
+}
+.id{
+    background-color: #212529;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+}
+
+.navbar ul li {
+  margin-left: 20px;
+}
+
+.navbar ul li a {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* Main */
+main {
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.actions {
+  margin-bottom: 15px;
+}
+
+.search-input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.sort-select {
+  padding: 6px 10px;
+  margin: 0 10px;
+  border-radius: 4px;
+}
+
+/* Buttons */
+.btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background: #3498db;
+  color: #fff;
+}
+
+.btn-edit {
+  background: #f1c40f;
+  color: #000;
+  margin-right: 5px;
+}
+
+.btn-delete {
+  background: #e74c3c;
+  color: #fff;
+}
+
+/* Table */
+.test-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.test-table th, .test-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.test-table th {
+  background: #f8f9fa;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.pagination a {
+  display: inline-block;
+  margin: 0 5px;
+  padding: 6px 10px;
+  border: 1px solid #3498db;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #3498db;
+}
+
+.pagination a.active {
+  background: #3498db;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #ecf0f1;
+  margin-top: 20px;
+  font-size: 13px;
+  background-color: #212529;
+}
